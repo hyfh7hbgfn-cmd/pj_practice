@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:pj_practice/screen/widget/widget_top_page.dart';
+import 'package:pj_practice/screen/top_page.dart';
 import 'package:pj_practice/shared/widget/app_button.dart';
 
 final counterProvider = StateNotifierProvider<CounterNotifier, int>((ref) {
@@ -59,7 +59,7 @@ class MyTopPage extends ConsumerWidget {
                 Navigator.push(
                   context,
                   MaterialPageRoute(
-                    builder: (context) => const WidgetTopPage(),
+                    builder: (context) => const TopPage(),
                   ),
                 );
               },
